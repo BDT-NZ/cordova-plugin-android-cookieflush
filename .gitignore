@@ -1,0 +1,25 @@
+# npm dependencies
+node_modules/
+
+# Local-only Claude Code documentation (do not publish)
+CLAUDE.md
+
+# IDE and Editor files
+.vs/
+.vscode/
+.idea/
+*.suo
+*.user
+*.code-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Log files
+*.log
+
+# Temporary files
+*.tmp
+*.bak

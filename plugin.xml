@@ -1,0 +1,19 @@
+<plugin id="cordova-plugin-android-cookieflush" version="1.0.0" xmlns="http://apache.org/cordova/ns/plugins/1.0" xmlns:android="http://schemas.android.com/apk/res/android">
+	<name>CookieFlushPlugin</name>
+	<description>Forces the Android WebView CookieManager to flush cookies to disk immediately, so cookies are not lost when the app process is killed.</description>
+	<js-module name="cookieFlush" src="www/cookieFlush.js">
+		<clobbers target="cordova.plugins.cookieFlush" />
+	</js-module>
+
+	<platform name="android">
+		<!-- onload=true instantiates the plugin at startup so its onPause/onDestroy
+		     hooks fire even when JS never calls flush() directly -->
+		<config-file target="res/xml/config.xml" parent="/*">
+			<feature name="CookieFlush">
+				<param name="android-package" value="nz.bdt.androidcookieflush.CookieFlush" />
+				<param name="onload" value="true" />
+			</feature>
+		</config-file>
+		<source-file src="src/android/CookieFlush.java" target-dir="src/nz/bdt/androidcookieflush" />
+	</platform>
+</plugin>

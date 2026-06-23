@@ -1,0 +1,39 @@
+{
+  "name": "cordova-plugin-android-cookieflush",
+  "version": "1.0.0",
+  "description": "Forces the Android WebView CookieManager to flush cookies to disk immediately, so cookies are not lost when the app process is killed.",
+  "cordova": {
+    "id": "cordova-plugin-android-cookieflush",
+    "platforms": [
+      "android"
+    ]
+  },
+  "files": [
+    "www",
+    "src",
+    "plugin.xml"
+  ],
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/BDT-NZ/cordova-plugin-android-cookieflush.git"
+  },
+  "keywords": [
+    "cordova",
+    "cordova-plugin",
+    "android",
+    "webview",
+    "cookies",
+    "cookiemanager",
+    "ecosystem:cordova",
+    "cordova-android"
+  ],
+  "author": "BDT Developer",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/BDT-NZ/cordova-plugin-android-cookieflush/issues"
+  },
+  "homepage": "https://github.com/BDT-NZ/cordova-plugin-android-cookieflush#readme"
+}
